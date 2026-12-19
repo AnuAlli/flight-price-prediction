@@ -1,0 +1,68 @@
+{
+  "rows_raw": 300153,
+  "rows_clean": 300030,
+  "outliers": {
+    "lower": -51824.0,
+    "upper": 99128.0,
+    "removed": 123
+  },
+  "m1": {
+    "r2": 0.9126440714212056,
+    "adjusted_r2": 0.9126331516116388
+  },
+  "m2": {
+    "r2": 0.9076456700150094,
+    "adjusted_r2": 0.9076437461107608
+  },
+  "top_features": [
+    "class_Economy",
+    "stops_zero",
+    "airline_Vistara",
+    "days_left",
+    "airline_Indigo"
+  ],
+  "standardized_magnitudes": {
+    "class_Economy": 20776.813764866936,
+    "stops_zero": 2464.993246408438,
+    "airline_Vistara": 1998.1860846286465,
+    "days_left": 1756.8191388092275,
+    "airline_Indigo": 733.3997455989985
+  },
+  "models": [
+    {
+      "model": "statsmodels_m1",
+      "MAE": 4526.178199353204,
+      "RMSE": 6664.379420420191,
+      "R2": 0.9129480669876734,
+      "Adjusted_R2": 0.9126331516116388
+    },
+    {
+      "model": "statsmodels_m2",
+      "MAE": 4604.307757012755,
+      "RMSE": 6856.854692316363,
+      "R2": 0.9078471264118139,
+      "Adjusted_R2": 0.9076437461107608
+    },
+    {
+      "model": "sklearn_linear_top5",
+      "MAE": 4604.307757012743,
+      "RMSE": 6856.854692316362,
+      "R2": 0.9078471264118139,
+      "Adjusted_R2": null
+    },
+    {
+      "model": "polynomial_degree_2",
+      "MAE": 18714.42416537432,
+      "RMSE": 21653.577644903744,
+      "R2": 0.08099407133959424,
+      "Adjusted_R2": null
+    },
+    {
+      "model": "polynomial_degree_3",
+      "MAE": 18719.524101833747,
+      "RMSE": 21652.55864072704,
+      "R2": 0.08108056502301253,
+      "Adjusted_R2": null
+    }
+  ]
+}
