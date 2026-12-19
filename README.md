@@ -1,8 +1,8 @@
 # Flight Price Prediction
 
-A reproducible linear-regression portfolio analysis of **300,153 listed Indian flights** (300,030 after price-outlier removal). The goal is to explain how airline, cabin class, stops, booking lead time, departure/arrival time, duration and route relate to the listed ticket price, and to compare a full OLS model with a compact top-five OLS model and non-OLS baselines.
+A linear-regression analysis of **300,153 listed Indian flights** (300,030 after price-outlier removal). I built it to find out how much of a ticket price is explained by the things visible when booking — airline, cabin class, stops, booking lead time, departure and arrival time, duration and route — and to compare a full OLS model against a compact top-five OLS model and non-OLS baselines.
 
-The dataset comes from the ProjectPro Data Science workspace hands-on lab and is publicly hosted here: <https://daxg39y63pxwu.cloudfront.net/hands-on-labs/2874/flight-price-prediction-using-machine-learning/datasets/Flight_Price_Prediction.csv>. The repository's `data/raw/Flight_Price_Prediction.csv.gz` is a compressed copy of that CSV (ignored by git); `scripts/download_data.py` re-downloads the CSV, compresses it, and fetches the data dictionary when raw files are absent.
+The dataset is a public CSV of Indian domestic flight listings, available at <https://daxg39y63pxwu.cloudfront.net/hands-on-labs/2874/flight-price-prediction-using-machine-learning/datasets/Flight_Price_Prediction.csv>. The repository's `data/raw/Flight_Price_Prediction.csv.gz` is a compressed copy of that CSV (ignored by git); `scripts/download_data.py` re-downloads the CSV, compresses it, and fetches the data dictionary when raw files are absent.
 
 ## Workflow
 
